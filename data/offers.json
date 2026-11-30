@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
  "isDemo": false,
- "lastSuccessfulUpdate": "2026-11-23T05:44:54.312Z",
- "generatedAt": "2026-11-23T06:22:17.425Z",
+ "lastSuccessfulUpdate": "2026-11-30T16:11:55.322Z",
+ "generatedAt": "2026-11-30T16:11:55.322Z",
  "sources": [
   {
    "id": "edeka",
@@ -12,11 +12,11 @@
    "scope": "store",
    "url": "https://www.edeka.de/eh/angebote.jsp",
    "storeIds": [],
-   "status": "ok",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
+   "status": "error",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
    "lastSuccessAt": "2026-11-23T05:44:54.312Z",
-   "message": "16 van 17 filialen gecontroleerd. Niet gelukt: EDEKA Reuling (Bocholt): 0 aanbiedingen ontvangen",
-   "rawCount": 2976,
+   "message": "Geen enkel EDEKA-filiaal kon worden gecontroleerd. EDEKA Brüggemeier (Emmerich am Rhein): HTTP 406; EDEKA Brüggemeier (Emmerich am Rhein): HTTP 406; E center Schroff (Kleve): HTTP 406; E center Schroff Getränkemarkt (Kleve): HTTP 406; E center Brüggemeier (Kleve): HTTP 406; EDEKA Gommers (Kleve): HTTP 406; EDEKA Flintrop (Goch): HTTP 406; EDEKA Flintrop (Goch): HTTP 406; EDEKA Gommers (Rees): HTTP 406; EDEKA Roes (Rees): HTTP 406; EDEKA Harmeling (Bocholt): HTTP 406; EDEKA Reuling (Bocholt): HTTP 406; EDEKA Elskamp (Bocholt): HTTP 406; EDEKA Elskamp (Bocholt): HTTP 406; EDEKA Görkes (Bocholt): HTTP 406; EDEKA Frericks (Bocholt): HTTP 406; E center Harmeling (Rhede): HTTP 406 Laatste succesvolle gegevens (90) blijven zichtbaar.",
+   "rawCount": 0,
    "offerCount": 90,
    "rejectedCount": 0
   },
@@ -29,7 +29,7 @@
    "url": "https://www.rewe.de/angebote/nationale-angebote/",
    "storeIds": [],
    "status": "error",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
    "lastSuccessAt": null,
    "message": "Geen prijzen gevonden op rewe.de (structuur gewijzigd of geblokkeerd). alkoholfreie-getraenke/: HTTP 403 (toegang geweigerd of te veel verzoeken; niet omzeild); topangebote/: HTTP 403 (toegang geweigerd of te veel verzoeken; niet omzeild); thema-der-woche/: HTTP 403 (toegang geweigerd of te veel verzoeken; niet omzeild); rewe-bonus-produkte/: HTTP 403 (toegang geweigerd of te veel verzoeken; niet omzeild)",
    "rawCount": 0,
@@ -45,11 +45,11 @@
    "url": "https://filiale.kaufland.de/angebote/aktuelle-woche.html",
    "storeIds": [],
    "status": "ok",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "lastSuccessAt": "2026-11-23T05:44:54.312Z",
-   "message": "Kaufland-folder (standaard, zonder filiaalkeuze): 2060 aanbiedingen gelezen.",
-   "rawCount": 2060,
-   "offerCount": 1,
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "lastSuccessAt": "2026-11-30T16:11:55.322Z",
+   "message": "Kaufland-folder (standaard, zonder filiaalkeuze): 2254 aanbiedingen gelezen.",
+   "rawCount": 2254,
+   "offerCount": 2,
    "rejectedCount": 0
   },
   {
@@ -61,7 +61,7 @@
    "url": "https://www.lidl.de/c/online-prospekte/s10005610",
    "storeIds": [],
    "status": "unsupported",
-   "checkedAt": "2026-11-23T06:22:17.425Z",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
    "lastSuccessAt": null,
    "message": "Online folder bevat geen prijzen; lidl.de weigert verzoeken van GitHub-servers wisselend. Wordt wekelijks via de folderscan handmatig bijgewerkt.",
    "rawCount": null,
@@ -77,7 +77,7 @@
    "url": "https://www.netto-online.de/filialangebote",
    "storeIds": [],
    "status": "unsupported",
-   "checkedAt": "2026-11-23T06:22:17.425Z",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
    "lastSuccessAt": null,
    "message": "Aanbiedingen alleen na filiaalkeuze; robots.txt sluit de data-endpoints uit. Wordt wekelijks via de folderscan handmatig bijgewerkt.",
    "rawCount": null,
@@ -93,10 +93,10 @@
    "url": "https://www.aldi-sued.de/de/angebote.html",
    "storeIds": [],
    "status": "ok",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "lastSuccessAt": "2026-11-23T05:44:54.312Z",
-   "message": "225 dranken gecontroleerd in de ALDI SÜD-API.",
-   "rawCount": 225,
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "lastSuccessAt": "2026-11-30T16:11:55.322Z",
+   "message": "231 dranken gecontroleerd in de ALDI SÜD-API.",
+   "rawCount": 231,
    "offerCount": 0,
    "rejectedCount": 0
   },
@@ -109,12 +109,12 @@
    "url": "https://www.penny.de/angebote",
    "storeIds": [],
    "status": "ok",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "lastSuccessAt": "2026-11-23T05:44:54.312Z",
-   "message": "Week 2026-48, 2 verkoopregio('s).",
-   "rawCount": 470,
-   "offerCount": 24,
-   "rejectedCount": 2
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "lastSuccessAt": "2026-11-30T16:11:55.322Z",
+   "message": "Week 2026-49, 2 verkoopregio('s).",
+   "rawCount": 462,
+   "offerCount": 14,
+   "rejectedCount": 0
   },
   {
    "id": "trinkgut",
@@ -125,7 +125,7 @@
    "url": "https://www.trinkgut.de/angebote/",
    "storeIds": [],
    "status": "unsupported",
-   "checkedAt": "2026-11-23T06:22:17.425Z",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
    "lastSuccessAt": null,
    "message": "Niet onderzocht voor automatische verwerking. Handmatige invoer.",
    "rawCount": null,
@@ -141,7 +141,7 @@
    "url": "https://www.getraenke-hoffmann.de/angebote",
    "storeIds": [],
    "status": "unsupported",
-   "checkedAt": "2026-11-23T06:22:17.425Z",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
    "lastSuccessAt": null,
    "message": "Niet onderzocht voor automatische verwerking. Handmatige invoer.",
    "rawCount": null,
@@ -157,8 +157,8 @@
    "url": "data/manual-offers.csv",
    "storeIds": [],
    "status": "manual",
-   "checkedAt": "2026-11-23T06:22:17.425Z",
-   "lastSuccessAt": "2026-11-23T06:22:17.425Z",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "lastSuccessAt": "2026-11-30T16:11:55.322Z",
    "message": "6 handmatige regels ingelezen.",
    "rawCount": 6,
    "offerCount": 6,
@@ -205,7 +205,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "5abe590f2368",
@@ -246,7 +246,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "be055bab7910",
@@ -287,7 +287,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "d68f813459e0",
@@ -328,7 +328,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "1182fc162ee0",
@@ -369,7 +369,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "503d807674cb",
@@ -410,7 +410,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "595b96ed8dd4",
@@ -451,7 +451,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "bdfa39531dff",
@@ -492,7 +492,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "27803d749ee1",
@@ -533,7 +533,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "a57a22e211b8",
@@ -574,7 +574,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "bcb6614f98e3",
@@ -615,7 +615,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "898d4c36bc6b",
@@ -656,7 +656,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "073e099bd419",
@@ -697,7 +697,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "0e0f25c4216f",
@@ -738,7 +738,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "5af4d0fe8d8e",
@@ -779,10 +779,10 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
-   "id": "68f49a87d4d3a",
+   "id": "7daacf1fce58",
    "sourceId": "penny",
    "chain": "penny",
    "chainName": "PENNY",
@@ -797,40 +797,38 @@
    ],
    "category": "frisdrank",
    "brand": "Coca-Cola",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 6 x 0,33 l (1 l = 2.02)",
    "variants": [],
    "variantsOpen": true,
    "variantAssumed": false,
    "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 0.99,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "packType": "blik",
+   "unitVolumeL": 0.33,
+   "unitsPerPack": 6,
+   "packPrice": 3.99,
+   "depositPerUnit": 0.25,
+   "depositSource": "afgeleid",
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-05",
    "conditions": {
     "loyaltyCard": false,
-    "appCoupon": true,
+    "appCoupon": false,
     "minQty": null,
     "maxQty": null,
-    "notes": [
-     "Prijs alleen met coupon in de PENNY App."
-    ]
+    "notes": []
    },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.99,
-   "unitPriceExact": 0.99,
-   "pricePerLiter": 0.79,
-   "pricePerLiterExact": 0.792,
-   "totalLiters": 1.25,
+   "sourceUrl": "https://www.penny.de/angebote/getraenke1/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 0.67,
+   "unitPriceExact": 0.665,
+   "pricePerLiter": 2.02,
+   "pricePerLiterExact": 2.015151515151515,
+   "totalLiters": 1.98,
    "stale": false
   },
   {
-   "id": "543bb2d933c7a",
+   "id": "8b6c254b8b69",
    "sourceId": "penny",
    "chain": "penny",
    "chainName": "PENNY",
@@ -840,68 +838,20 @@
    ],
    "category": "frisdrank",
    "brand": "Coca-Cola",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 6 x 0,33 l (1 l = 2.02)",
    "variants": [],
    "variantsOpen": true,
    "variantAssumed": false,
    "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 0.99,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": true,
-    "minQty": null,
-    "maxQty": null,
-    "notes": [
-     "Prijs alleen met coupon in de PENNY App."
-    ]
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.99,
-   "unitPriceExact": 0.99,
-   "pricePerLiter": 0.79,
-   "pricePerLiterExact": 0.792,
-   "totalLiters": 1.25,
-   "stale": false
-  },
-  {
-   "id": "68f49a87d4d3",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-emmerich-elten",
-    "penny-emmerich-nierenberger",
-    "penny-kleve",
-    "penny-bocholt-roonstr",
-    "penny-bocholt-westend",
-    "penny-bocholt-suderwick"
-   ],
-   "category": "frisdrank",
-   "brand": "Coca-Cola",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 1.19,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "packType": "blik",
+   "unitVolumeL": 0.33,
+   "unitsPerPack": 6,
+   "packPrice": 3.99,
+   "depositPerUnit": 0.25,
+   "depositSource": "afgeleid",
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-05",
    "conditions": {
     "loyaltyCard": false,
     "appCoupon": false,
@@ -909,54 +859,13 @@
     "maxQty": null,
     "notes": []
    },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 1.19,
-   "unitPriceExact": 1.19,
-   "pricePerLiter": 0.95,
-   "pricePerLiterExact": 0.952,
-   "totalLiters": 1.25,
-   "stale": false
-  },
-  {
-   "id": "543bb2d933c7",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-rhede"
-   ],
-   "category": "frisdrank",
-   "brand": "Coca-Cola",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 1.19,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 1.19,
-   "unitPriceExact": 1.19,
-   "pricePerLiter": 0.95,
-   "pricePerLiterExact": 0.952,
-   "totalLiters": 1.25,
+   "sourceUrl": "https://www.penny.de/angebote/getraenke1/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 0.67,
+   "unitPriceExact": 0.665,
+   "pricePerLiter": 2.02,
+   "pricePerLiterExact": 2.015151515151515,
+   "totalLiters": 1.98,
    "stale": false
   },
   {
@@ -1005,6 +914,227 @@
    "stale": false
   },
   {
+   "id": "0807aff8327b",
+   "sourceId": "kaufland",
+   "chain": "kaufland",
+   "chainName": "Kaufland",
+   "scope": "national",
+   "storeIds": [],
+   "category": "frisdrank",
+   "brand": "Coca-Cola",
+   "product": "COCA-COLA oder FANTA Erfrischungsgetränk",
+   "description": "je 2-l-PET-Fl., Cola, versch. Sorten, oder Fanta Orange, z. T. koffeinhaltig (+ 0.25 Pfand) (1 l = 0.65)",
+   "variants": [
+    "Orange"
+   ],
+   "variantsOpen": true,
+   "variantAssumed": false,
+   "sugarTypes": [
+    "regular"
+   ],
+   "packType": "fles",
+   "unitVolumeL": 2,
+   "unitsPerPack": 1,
+   "packPrice": 1.29,
+   "depositPerUnit": 0.25,
+   "depositSource": "bron",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "conditions": {
+    "loyaltyCard": false,
+    "appCoupon": false,
+    "minQty": null,
+    "maxQty": null,
+    "notes": []
+   },
+   "sourceUrl": "https://filiale.kaufland.de/angebote/aktuelle-woche.html",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 1.29,
+   "unitPriceExact": 1.29,
+   "pricePerLiter": 0.65,
+   "pricePerLiterExact": 0.645,
+   "totalLiters": 2,
+   "stale": false
+  },
+  {
+   "id": "dee98202d628a",
+   "sourceId": "penny",
+   "chain": "penny",
+   "chainName": "PENNY",
+   "scope": "store",
+   "storeIds": [
+    "penny-emmerich-elten",
+    "penny-emmerich-nierenberger",
+    "penny-kleve",
+    "penny-bocholt-roonstr",
+    "penny-bocholt-westend",
+    "penny-bocholt-suderwick"
+   ],
+   "category": "frisdrank",
+   "brand": "Coca-Cola",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 2 l (1 l = 0.75)",
+   "variants": [],
+   "variantsOpen": true,
+   "variantAssumed": false,
+   "sugarTypes": [],
+   "packType": "fles",
+   "unitVolumeL": 2,
+   "unitsPerPack": 1,
+   "packPrice": 1.29,
+   "depositPerUnit": null,
+   "depositSource": "onbekend",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "conditions": {
+    "loyaltyCard": false,
+    "appCoupon": true,
+    "minQty": null,
+    "maxQty": null,
+    "notes": [
+     "Prijs alleen met coupon in de PENNY App."
+    ]
+   },
+   "sourceUrl": "https://www.penny.de/angebote/top-angebote/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 1.29,
+   "unitPriceExact": 1.29,
+   "pricePerLiter": 0.65,
+   "pricePerLiterExact": 0.645,
+   "totalLiters": 2,
+   "stale": false
+  },
+  {
+   "id": "2802758789b0a",
+   "sourceId": "penny",
+   "chain": "penny",
+   "chainName": "PENNY",
+   "scope": "store",
+   "storeIds": [
+    "penny-rhede"
+   ],
+   "category": "frisdrank",
+   "brand": "Coca-Cola",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 2 l (1 l = 0.75)",
+   "variants": [],
+   "variantsOpen": true,
+   "variantAssumed": false,
+   "sugarTypes": [],
+   "packType": "fles",
+   "unitVolumeL": 2,
+   "unitsPerPack": 1,
+   "packPrice": 1.29,
+   "depositPerUnit": null,
+   "depositSource": "onbekend",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "conditions": {
+    "loyaltyCard": false,
+    "appCoupon": true,
+    "minQty": null,
+    "maxQty": null,
+    "notes": [
+     "Prijs alleen met coupon in de PENNY App."
+    ]
+   },
+   "sourceUrl": "https://www.penny.de/angebote/top-angebote/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 1.29,
+   "unitPriceExact": 1.29,
+   "pricePerLiter": 0.65,
+   "pricePerLiterExact": 0.645,
+   "totalLiters": 2,
+   "stale": false
+  },
+  {
+   "id": "dee98202d628",
+   "sourceId": "penny",
+   "chain": "penny",
+   "chainName": "PENNY",
+   "scope": "store",
+   "storeIds": [
+    "penny-emmerich-elten",
+    "penny-emmerich-nierenberger",
+    "penny-kleve",
+    "penny-bocholt-roonstr",
+    "penny-bocholt-westend",
+    "penny-bocholt-suderwick"
+   ],
+   "category": "frisdrank",
+   "brand": "Coca-Cola",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 2 l (1 l = 0.75)",
+   "variants": [],
+   "variantsOpen": true,
+   "variantAssumed": false,
+   "sugarTypes": [],
+   "packType": "fles",
+   "unitVolumeL": 2,
+   "unitsPerPack": 1,
+   "packPrice": 1.49,
+   "depositPerUnit": null,
+   "depositSource": "onbekend",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "conditions": {
+    "loyaltyCard": false,
+    "appCoupon": false,
+    "minQty": null,
+    "maxQty": null,
+    "notes": []
+   },
+   "sourceUrl": "https://www.penny.de/angebote/top-angebote/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 1.49,
+   "unitPriceExact": 1.49,
+   "pricePerLiter": 0.75,
+   "pricePerLiterExact": 0.745,
+   "totalLiters": 2,
+   "stale": false
+  },
+  {
+   "id": "2802758789b0",
+   "sourceId": "penny",
+   "chain": "penny",
+   "chainName": "PENNY",
+   "scope": "store",
+   "storeIds": [
+    "penny-rhede"
+   ],
+   "category": "frisdrank",
+   "brand": "Coca-Cola",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 2 l (1 l = 0.75)",
+   "variants": [],
+   "variantsOpen": true,
+   "variantAssumed": false,
+   "sugarTypes": [],
+   "packType": "fles",
+   "unitVolumeL": 2,
+   "unitsPerPack": 1,
+   "packPrice": 1.49,
+   "depositPerUnit": null,
+   "depositSource": "onbekend",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "conditions": {
+    "loyaltyCard": false,
+    "appCoupon": false,
+    "minQty": null,
+    "maxQty": null,
+    "notes": []
+   },
+   "sourceUrl": "https://www.penny.de/angebote/top-angebote/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 1.49,
+   "unitPriceExact": 1.49,
+   "pricePerLiter": 0.75,
+   "pricePerLiterExact": 0.745,
+   "totalLiters": 2,
+   "stale": false
+  },
+  {
    "id": "b9fcfe8e8806",
    "sourceId": "edeka",
    "chain": "edeka",
@@ -1047,7 +1177,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "cc3c6afbb438",
@@ -1092,7 +1222,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "99511450c940",
@@ -1137,7 +1267,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "156c584f3b1e",
@@ -1182,7 +1312,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "b423fb78db63",
@@ -1227,7 +1357,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "50793225d126",
@@ -1272,7 +1402,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "9beed32fed85",
@@ -1317,7 +1447,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "3effd3f261a2",
@@ -1362,7 +1492,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "37b271ae844d",
@@ -1407,7 +1537,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "e060154739fb",
@@ -1452,7 +1582,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "d2d28d15a22f",
@@ -1497,7 +1627,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "8ac9283663d4",
@@ -1542,7 +1672,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "8f2e354d3f84",
@@ -1587,7 +1717,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "bf12d969561a",
@@ -1632,7 +1762,7 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
    "id": "3b4dbeb937f7",
@@ -1677,10 +1807,10 @@
    "pricePerLiter": 5.05,
    "pricePerLiterExact": 5.045454545454546,
    "totalLiters": 1.98,
-   "stale": false
+   "stale": true
   },
   {
-   "id": "0e63abb25894a",
+   "id": "37e9f8990409",
    "sourceId": "penny",
    "chain": "penny",
    "chainName": "PENNY",
@@ -1695,40 +1825,38 @@
    ],
    "category": "frisdrank",
    "brand": "Fanta",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 6 x 0,33 l (1 l = 2.02)",
    "variants": [],
    "variantsOpen": true,
    "variantAssumed": false,
    "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 0.99,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "packType": "blik",
+   "unitVolumeL": 0.33,
+   "unitsPerPack": 6,
+   "packPrice": 3.99,
+   "depositPerUnit": 0.25,
+   "depositSource": "afgeleid",
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-05",
    "conditions": {
     "loyaltyCard": false,
-    "appCoupon": true,
+    "appCoupon": false,
     "minQty": null,
     "maxQty": null,
-    "notes": [
-     "Prijs alleen met coupon in de PENNY App."
-    ]
+    "notes": []
    },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.99,
-   "unitPriceExact": 0.99,
-   "pricePerLiter": 0.79,
-   "pricePerLiterExact": 0.792,
-   "totalLiters": 1.25,
+   "sourceUrl": "https://www.penny.de/angebote/getraenke1/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 0.67,
+   "unitPriceExact": 0.665,
+   "pricePerLiter": 2.02,
+   "pricePerLiterExact": 2.015151515151515,
+   "totalLiters": 1.98,
    "stale": false
   },
   {
-   "id": "0f9541d0db3fa",
+   "id": "d68d906d34b7",
    "sourceId": "penny",
    "chain": "penny",
    "chainName": "PENNY",
@@ -1738,68 +1866,20 @@
    ],
    "category": "frisdrank",
    "brand": "Fanta",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 6 x 0,33 l (1 l = 2.02)",
    "variants": [],
    "variantsOpen": true,
    "variantAssumed": false,
    "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 0.99,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": true,
-    "minQty": null,
-    "maxQty": null,
-    "notes": [
-     "Prijs alleen met coupon in de PENNY App."
-    ]
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.99,
-   "unitPriceExact": 0.99,
-   "pricePerLiter": 0.79,
-   "pricePerLiterExact": 0.792,
-   "totalLiters": 1.25,
-   "stale": false
-  },
-  {
-   "id": "0e63abb25894",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-emmerich-elten",
-    "penny-emmerich-nierenberger",
-    "penny-kleve",
-    "penny-bocholt-roonstr",
-    "penny-bocholt-westend",
-    "penny-bocholt-suderwick"
-   ],
-   "category": "frisdrank",
-   "brand": "Fanta",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 1.19,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "packType": "blik",
+   "unitVolumeL": 0.33,
+   "unitsPerPack": 6,
+   "packPrice": 3.99,
+   "depositPerUnit": 0.25,
+   "depositSource": "afgeleid",
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-05",
    "conditions": {
     "loyaltyCard": false,
     "appCoupon": false,
@@ -1807,54 +1887,13 @@
     "maxQty": null,
     "notes": []
    },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 1.19,
-   "unitPriceExact": 1.19,
-   "pricePerLiter": 0.95,
-   "pricePerLiterExact": 0.952,
-   "totalLiters": 1.25,
-   "stale": false
-  },
-  {
-   "id": "0f9541d0db3f",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-rhede"
-   ],
-   "category": "frisdrank",
-   "brand": "Fanta",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 1.19,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 1.19,
-   "unitPriceExact": 1.19,
-   "pricePerLiter": 0.95,
-   "pricePerLiterExact": 0.952,
-   "totalLiters": 1.25,
+   "sourceUrl": "https://www.penny.de/angebote/getraenke1/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 0.67,
+   "unitPriceExact": 0.665,
+   "pricePerLiter": 2.02,
+   "pricePerLiterExact": 2.015151515151515,
+   "totalLiters": 1.98,
    "stale": false
   },
   {
@@ -1903,7 +1942,50 @@
    "stale": false
   },
   {
-   "id": "6d3d065c0411a",
+   "id": "6fd2fe7af713",
+   "sourceId": "kaufland",
+   "chain": "kaufland",
+   "chainName": "Kaufland",
+   "scope": "national",
+   "storeIds": [],
+   "category": "frisdrank",
+   "brand": "Fanta",
+   "product": "COCA-COLA oder FANTA Erfrischungsgetränk",
+   "description": "je 2-l-PET-Fl., Cola, versch. Sorten, oder Fanta Orange, z. T. koffeinhaltig (+ 0.25 Pfand) (1 l = 0.65)",
+   "variants": [
+    "Orange"
+   ],
+   "variantsOpen": true,
+   "variantAssumed": false,
+   "sugarTypes": [
+    "regular"
+   ],
+   "packType": "fles",
+   "unitVolumeL": 2,
+   "unitsPerPack": 1,
+   "packPrice": 1.29,
+   "depositPerUnit": 0.25,
+   "depositSource": "bron",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "conditions": {
+    "loyaltyCard": false,
+    "appCoupon": false,
+    "minQty": null,
+    "maxQty": null,
+    "notes": []
+   },
+   "sourceUrl": "https://filiale.kaufland.de/angebote/aktuelle-woche.html",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 1.29,
+   "unitPriceExact": 1.29,
+   "pricePerLiter": 0.65,
+   "pricePerLiterExact": 0.645,
+   "totalLiters": 2,
+   "stale": false
+  },
+  {
+   "id": "e68abafa50dea",
    "sourceId": "penny",
    "chain": "penny",
    "chainName": "PENNY",
@@ -1917,21 +1999,21 @@
     "penny-bocholt-suderwick"
    ],
    "category": "frisdrank",
-   "brand": "Mezzo Mix",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
+   "brand": "Fanta",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 2 l (1 l = 0.75)",
    "variants": [],
    "variantsOpen": true,
    "variantAssumed": false,
    "sugarTypes": [],
    "packType": "fles",
-   "unitVolumeL": 1.25,
+   "unitVolumeL": 2,
    "unitsPerPack": 1,
-   "packPrice": 0.99,
+   "packPrice": 1.29,
    "depositPerUnit": null,
    "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "conditions": {
     "loyaltyCard": false,
     "appCoupon": true,
@@ -1941,17 +2023,17 @@
      "Prijs alleen met coupon in de PENNY App."
     ]
    },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.99,
-   "unitPriceExact": 0.99,
-   "pricePerLiter": 0.79,
-   "pricePerLiterExact": 0.792,
-   "totalLiters": 1.25,
+   "sourceUrl": "https://www.penny.de/angebote/top-angebote/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 1.29,
+   "unitPriceExact": 1.29,
+   "pricePerLiter": 0.65,
+   "pricePerLiterExact": 0.645,
+   "totalLiters": 2,
    "stale": false
   },
   {
-   "id": "453734c41811a",
+   "id": "1645a05ca121a",
    "sourceId": "penny",
    "chain": "penny",
    "chainName": "PENNY",
@@ -1960,21 +2042,21 @@
     "penny-rhede"
    ],
    "category": "frisdrank",
-   "brand": "Mezzo Mix",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
+   "brand": "Fanta",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 2 l (1 l = 0.75)",
    "variants": [],
    "variantsOpen": true,
    "variantAssumed": false,
    "sugarTypes": [],
    "packType": "fles",
-   "unitVolumeL": 1.25,
+   "unitVolumeL": 2,
    "unitsPerPack": 1,
-   "packPrice": 0.99,
+   "packPrice": 1.29,
    "depositPerUnit": null,
    "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "conditions": {
     "loyaltyCard": false,
     "appCoupon": true,
@@ -1984,17 +2066,17 @@
      "Prijs alleen met coupon in de PENNY App."
     ]
    },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.99,
-   "unitPriceExact": 0.99,
-   "pricePerLiter": 0.79,
-   "pricePerLiterExact": 0.792,
-   "totalLiters": 1.25,
+   "sourceUrl": "https://www.penny.de/angebote/top-angebote/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 1.29,
+   "unitPriceExact": 1.29,
+   "pricePerLiter": 0.65,
+   "pricePerLiterExact": 0.645,
+   "totalLiters": 2,
    "stale": false
   },
   {
-   "id": "6d3d065c0411",
+   "id": "e68abafa50de",
    "sourceId": "penny",
    "chain": "penny",
    "chainName": "PENNY",
@@ -2008,21 +2090,21 @@
     "penny-bocholt-suderwick"
    ],
    "category": "frisdrank",
-   "brand": "Mezzo Mix",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
+   "brand": "Fanta",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 2 l (1 l = 0.75)",
    "variants": [],
    "variantsOpen": true,
    "variantAssumed": false,
    "sugarTypes": [],
    "packType": "fles",
-   "unitVolumeL": 1.25,
+   "unitVolumeL": 2,
    "unitsPerPack": 1,
-   "packPrice": 1.19,
+   "packPrice": 1.49,
    "depositPerUnit": null,
    "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "conditions": {
     "loyaltyCard": false,
     "appCoupon": false,
@@ -2030,17 +2112,17 @@
     "maxQty": null,
     "notes": []
    },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 1.19,
-   "unitPriceExact": 1.19,
-   "pricePerLiter": 0.95,
-   "pricePerLiterExact": 0.952,
-   "totalLiters": 1.25,
+   "sourceUrl": "https://www.penny.de/angebote/top-angebote/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 1.49,
+   "unitPriceExact": 1.49,
+   "pricePerLiter": 0.75,
+   "pricePerLiterExact": 0.745,
+   "totalLiters": 2,
    "stale": false
   },
   {
-   "id": "453734c41811",
+   "id": "1645a05ca121",
    "sourceId": "penny",
    "chain": "penny",
    "chainName": "PENNY",
@@ -2049,21 +2131,21 @@
     "penny-rhede"
    ],
    "category": "frisdrank",
-   "brand": "Mezzo Mix",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
+   "brand": "Fanta",
+   "product": "COCA-COLA oder FANTA",
+   "description": "je 2 l (1 l = 0.75)",
    "variants": [],
    "variantsOpen": true,
    "variantAssumed": false,
    "sugarTypes": [],
    "packType": "fles",
-   "unitVolumeL": 1.25,
+   "unitVolumeL": 2,
    "unitsPerPack": 1,
-   "packPrice": 1.19,
+   "packPrice": 1.49,
    "depositPerUnit": null,
    "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "conditions": {
     "loyaltyCard": false,
     "appCoupon": false,
@@ -2071,13 +2153,13 @@
     "maxQty": null,
     "notes": []
    },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 1.19,
-   "unitPriceExact": 1.19,
-   "pricePerLiter": 0.95,
-   "pricePerLiterExact": 0.952,
-   "totalLiters": 1.25,
+   "sourceUrl": "https://www.penny.de/angebote/top-angebote/coca-cola-oder-fanta",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 1.49,
+   "unitPriceExact": 1.49,
+   "pricePerLiter": 0.75,
+   "pricePerLiterExact": 0.745,
+   "totalLiters": 2,
    "stale": false
   },
   {
@@ -2126,6 +2208,101 @@
    "stale": false
   },
   {
+   "id": "534f5dd0df8c",
+   "sourceId": "penny",
+   "chain": "penny",
+   "chainName": "PENNY",
+   "scope": "store",
+   "storeIds": [
+    "penny-emmerich-elten",
+    "penny-emmerich-nierenberger",
+    "penny-kleve",
+    "penny-bocholt-roonstr",
+    "penny-bocholt-westend",
+    "penny-bocholt-suderwick"
+   ],
+   "category": "energy",
+   "brand": "Monster Energy",
+   "product": "MONSTER Energy Drink",
+   "description": "je 10 x 0,5 l (1 l = 1.78)",
+   "variants": [
+    "Original"
+   ],
+   "variantsOpen": false,
+   "variantAssumed": true,
+   "sugarTypes": [
+    "regular"
+   ],
+   "packType": "blik",
+   "unitVolumeL": 0.5,
+   "unitsPerPack": 10,
+   "packPrice": 8.89,
+   "depositPerUnit": 0.25,
+   "depositSource": "afgeleid",
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-05",
+   "conditions": {
+    "loyaltyCard": false,
+    "appCoupon": false,
+    "minQty": null,
+    "maxQty": null,
+    "notes": []
+   },
+   "sourceUrl": "https://www.penny.de/angebote/getraenke1/monster-energy-drink",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 0.89,
+   "unitPriceExact": 0.889,
+   "pricePerLiter": 1.78,
+   "pricePerLiterExact": 1.778,
+   "totalLiters": 5,
+   "stale": false
+  },
+  {
+   "id": "1735bccfb23f",
+   "sourceId": "penny",
+   "chain": "penny",
+   "chainName": "PENNY",
+   "scope": "store",
+   "storeIds": [
+    "penny-rhede"
+   ],
+   "category": "energy",
+   "brand": "Monster Energy",
+   "product": "MONSTER Energy Drink",
+   "description": "je 10 x 0,5 l (1 l = 1.78)",
+   "variants": [
+    "Original"
+   ],
+   "variantsOpen": false,
+   "variantAssumed": true,
+   "sugarTypes": [
+    "regular"
+   ],
+   "packType": "blik",
+   "unitVolumeL": 0.5,
+   "unitsPerPack": 10,
+   "packPrice": 8.89,
+   "depositPerUnit": 0.25,
+   "depositSource": "afgeleid",
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-05",
+   "conditions": {
+    "loyaltyCard": false,
+    "appCoupon": false,
+    "minQty": null,
+    "maxQty": null,
+    "notes": []
+   },
+   "sourceUrl": "https://www.penny.de/angebote/getraenke1/monster-energy-drink",
+   "checkedAt": "2026-11-30T16:11:55.322Z",
+   "unitPrice": 0.89,
+   "unitPriceExact": 0.889,
+   "pricePerLiter": 1.78,
+   "pricePerLiterExact": 1.778,
+   "totalLiters": 5,
+   "stale": false
+  },
+  {
    "id": "0f21576681d7",
    "sourceId": "edeka",
    "chain": "edeka",
@@ -2164,7 +2341,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "e3ff5270c722",
@@ -2205,7 +2382,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "71d29fed03b6",
@@ -2246,7 +2423,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "03adfa1280b3",
@@ -2287,7 +2464,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "12c7b4473e89",
@@ -2328,7 +2505,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "067a85d8e4c0",
@@ -2369,7 +2546,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "c5b3d89ea776",
@@ -2410,7 +2587,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "3b9f29b55c7f",
@@ -2451,7 +2628,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "2f4a6ac4c76a",
@@ -2492,7 +2669,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "94859b7798b2",
@@ -2533,7 +2710,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "7a827c9c904a",
@@ -2574,7 +2751,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "072e5861aa19",
@@ -2615,7 +2792,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "69d68d00d3a8",
@@ -2656,7 +2833,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "f4058233b18a",
@@ -2697,7 +2874,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
+   "stale": true
   },
   {
    "id": "00e1b8d52a69",
@@ -2738,94 +2915,7 @@
    "pricePerLiter": 1.98,
    "pricePerLiterExact": 1.98,
    "totalLiters": 0.5,
-   "stale": false
-  },
-  {
-   "id": "85e3e22c8841",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-emmerich-elten",
-    "penny-emmerich-nierenberger",
-    "penny-kleve",
-    "penny-bocholt-roonstr",
-    "penny-bocholt-westend",
-    "penny-bocholt-suderwick"
-   ],
-   "category": "frisdrank",
-   "brand": "Pepsi",
-   "product": "PEPSI oder SCHWIP SCHWAP",
-   "description": "je 0,33 l (1 l = 2.09)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "blik",
-   "unitVolumeL": 0.33,
-   "unitsPerPack": 1,
-   "packPrice": 0.69,
-   "depositPerUnit": 0.25,
-   "depositSource": "afgeleid",
-   "validFrom": "2026-11-26",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke1/pepsi-oder-schwip-schwap",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.69,
-   "unitPriceExact": 0.69,
-   "pricePerLiter": 2.09,
-   "pricePerLiterExact": 2.090909090909091,
-   "totalLiters": 0.33,
-   "stale": false
-  },
-  {
-   "id": "9605757cbd9b",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-rhede"
-   ],
-   "category": "frisdrank",
-   "brand": "Pepsi",
-   "product": "PEPSI oder SCHWIP SCHWAP",
-   "description": "je 0,33 l (1 l = 2.09)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "blik",
-   "unitVolumeL": 0.33,
-   "unitsPerPack": 1,
-   "packPrice": 0.69,
-   "depositPerUnit": 0.25,
-   "depositSource": "afgeleid",
-   "validFrom": "2026-11-26",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke1/pepsi-oder-schwip-schwap",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.69,
-   "unitPriceExact": 0.69,
-   "pricePerLiter": 2.09,
-   "pricePerLiterExact": 2.090909090909091,
-   "totalLiters": 0.33,
-   "stale": false
+   "stale": true
   },
   {
    "id": "be7976c27817",
@@ -2866,7 +2956,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "fa5e57d33499",
@@ -2907,7 +2997,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "4fedbb570982",
@@ -2948,7 +3038,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "fc8e5e27868e",
@@ -2989,7 +3079,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "549e4f39b0ba",
@@ -3030,7 +3120,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "63f69c6f34cb",
@@ -3071,7 +3161,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "3edb143f6f58",
@@ -3112,7 +3202,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "0ec84460818e",
@@ -3153,7 +3243,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "d2022f30f70b",
@@ -3194,7 +3284,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "d3f6a573552a",
@@ -3235,7 +3325,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "16afb89ff5f8",
@@ -3276,7 +3366,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "7892e4ea7acf",
@@ -3317,7 +3407,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "7c7a485c2bfc",
@@ -3358,7 +3448,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "36245f443be2",
@@ -3399,7 +3489,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "e79259ae1ee5",
@@ -3440,7 +3530,7 @@
    "pricePerLiter": 0.63,
    "pricePerLiterExact": 0.632,
    "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "4cc2925bc236",
@@ -3526,7 +3616,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "910d4ad656ef",
@@ -3567,7 +3657,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "00a9b06cab1a",
@@ -3608,7 +3698,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "d9d23fe17213",
@@ -3649,7 +3739,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "712540c1d958",
@@ -3690,7 +3780,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "b665cd6646bb",
@@ -3731,7 +3821,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "0a53267c3714",
@@ -3772,7 +3862,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "df5cd0668582",
@@ -3813,7 +3903,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "6bd13831fba5",
@@ -3854,7 +3944,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "f878599e253e",
@@ -3895,7 +3985,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "8e34b9871485",
@@ -3936,7 +4026,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "17286bded761",
@@ -3977,7 +4067,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "aaa7a6e35177",
@@ -4018,7 +4108,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "261ffba82543",
@@ -4059,7 +4149,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "71c801d1070d",
@@ -4100,46 +4190,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
-  },
-  {
-   "id": "a03c533c35d8",
-   "sourceId": "kaufland",
-   "chain": "kaufland",
-   "chainName": "Kaufland",
-   "scope": "national",
-   "storeIds": [],
-   "category": "energy",
-   "brand": "Red Bull",
-   "product": "RED BULL Energy Drink oder Erfrischungsgetränk",
-   "description": "je 0,25 - 0,33-l-Dose, versch. Sorten, z. T. taurin- und koffeinhaltig (+ 0.25 Pfand) (1 l = 2.58 - 3.40)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "blik",
-   "unitVolumeL": 0.33,
-   "unitsPerPack": 1,
-   "packPrice": 0.85,
-   "depositPerUnit": 0.25,
-   "depositSource": "bron",
-   "validFrom": "2026-11-26",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://filiale.kaufland.de/angebote/aktuelle-woche.html",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.85,
-   "unitPriceExact": 0.85,
-   "pricePerLiter": 2.58,
-   "pricePerLiterExact": 2.5757575757575757,
-   "totalLiters": 0.33,
-   "stale": false
+   "stale": true
   },
   {
    "id": "95710689f6e7",
@@ -4187,287 +4238,6 @@
    "stale": false
   },
   {
-   "id": "d6159f4c0826a",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-emmerich-elten",
-    "penny-emmerich-nierenberger",
-    "penny-kleve",
-    "penny-bocholt-roonstr",
-    "penny-bocholt-westend",
-    "penny-bocholt-suderwick"
-   ],
-   "category": "energy",
-   "brand": "Red Bull",
-   "product": "RED BULL Energy-Drink",
-   "description": "je 250 ml (1 l = 3.96)",
-   "variants": [
-    "Original"
-   ],
-   "variantsOpen": false,
-   "variantAssumed": true,
-   "sugarTypes": [
-    "regular"
-   ],
-   "packType": "blik",
-   "unitVolumeL": 0.25,
-   "unitsPerPack": 1,
-   "packPrice": 0.89,
-   "depositPerUnit": 0.25,
-   "depositSource": "afgeleid",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": true,
-    "minQty": null,
-    "maxQty": null,
-    "notes": [
-     "Prijs alleen met coupon in de PENNY App."
-    ]
-   },
-   "sourceUrl": "https://www.penny.de/angebote/top-angebote/red-bull-energy-drink",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.89,
-   "unitPriceExact": 0.89,
-   "pricePerLiter": 3.56,
-   "pricePerLiterExact": 3.56,
-   "totalLiters": 0.25,
-   "stale": false
-  },
-  {
-   "id": "e88ba49a257ba",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-rhede"
-   ],
-   "category": "energy",
-   "brand": "Red Bull",
-   "product": "RED BULL Energy-Drink",
-   "description": "je 250 ml (1 l = 3.96)",
-   "variants": [
-    "Original"
-   ],
-   "variantsOpen": false,
-   "variantAssumed": true,
-   "sugarTypes": [
-    "regular"
-   ],
-   "packType": "blik",
-   "unitVolumeL": 0.25,
-   "unitsPerPack": 1,
-   "packPrice": 0.89,
-   "depositPerUnit": 0.25,
-   "depositSource": "afgeleid",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": true,
-    "minQty": null,
-    "maxQty": null,
-    "notes": [
-     "Prijs alleen met coupon in de PENNY App."
-    ]
-   },
-   "sourceUrl": "https://www.penny.de/angebote/top-angebote/red-bull-energy-drink",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.89,
-   "unitPriceExact": 0.89,
-   "pricePerLiter": 3.56,
-   "pricePerLiterExact": 3.56,
-   "totalLiters": 0.25,
-   "stale": false
-  },
-  {
-   "id": "d6159f4c0826",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-emmerich-elten",
-    "penny-emmerich-nierenberger",
-    "penny-kleve",
-    "penny-bocholt-roonstr",
-    "penny-bocholt-westend",
-    "penny-bocholt-suderwick"
-   ],
-   "category": "energy",
-   "brand": "Red Bull",
-   "product": "RED BULL Energy-Drink",
-   "description": "je 250 ml (1 l = 3.96)",
-   "variants": [
-    "Original"
-   ],
-   "variantsOpen": false,
-   "variantAssumed": true,
-   "sugarTypes": [
-    "regular"
-   ],
-   "packType": "blik",
-   "unitVolumeL": 0.25,
-   "unitsPerPack": 1,
-   "packPrice": 0.99,
-   "depositPerUnit": 0.25,
-   "depositSource": "afgeleid",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://www.penny.de/angebote/top-angebote/red-bull-energy-drink",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.99,
-   "unitPriceExact": 0.99,
-   "pricePerLiter": 3.96,
-   "pricePerLiterExact": 3.96,
-   "totalLiters": 0.25,
-   "stale": false
-  },
-  {
-   "id": "e88ba49a257b",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-rhede"
-   ],
-   "category": "energy",
-   "brand": "Red Bull",
-   "product": "RED BULL Energy-Drink",
-   "description": "je 250 ml (1 l = 3.96)",
-   "variants": [
-    "Original"
-   ],
-   "variantsOpen": false,
-   "variantAssumed": true,
-   "sugarTypes": [
-    "regular"
-   ],
-   "packType": "blik",
-   "unitVolumeL": 0.25,
-   "unitsPerPack": 1,
-   "packPrice": 0.99,
-   "depositPerUnit": 0.25,
-   "depositSource": "afgeleid",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://www.penny.de/angebote/top-angebote/red-bull-energy-drink",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.99,
-   "unitPriceExact": 0.99,
-   "pricePerLiter": 3.96,
-   "pricePerLiterExact": 3.96,
-   "totalLiters": 0.25,
-   "stale": false
-  },
-  {
-   "id": "faae33c51a13",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-emmerich-elten",
-    "penny-emmerich-nierenberger",
-    "penny-kleve",
-    "penny-bocholt-roonstr",
-    "penny-bocholt-westend",
-    "penny-bocholt-suderwick"
-   ],
-   "category": "frisdrank",
-   "brand": "Schwip Schwap",
-   "product": "PEPSI oder SCHWIP SCHWAP",
-   "description": "je 0,33 l (1 l = 2.09)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "blik",
-   "unitVolumeL": 0.33,
-   "unitsPerPack": 1,
-   "packPrice": 0.69,
-   "depositPerUnit": 0.25,
-   "depositSource": "afgeleid",
-   "validFrom": "2026-11-26",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke1/pepsi-oder-schwip-schwap",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.69,
-   "unitPriceExact": 0.69,
-   "pricePerLiter": 2.09,
-   "pricePerLiterExact": 2.090909090909091,
-   "totalLiters": 0.33,
-   "stale": false
-  },
-  {
-   "id": "efc5141b4fb8",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-rhede"
-   ],
-   "category": "frisdrank",
-   "brand": "Schwip Schwap",
-   "product": "PEPSI oder SCHWIP SCHWAP",
-   "description": "je 0,33 l (1 l = 2.09)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "blik",
-   "unitVolumeL": 0.33,
-   "unitsPerPack": 1,
-   "packPrice": 0.69,
-   "depositPerUnit": 0.25,
-   "depositSource": "afgeleid",
-   "validFrom": "2026-11-26",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke1/pepsi-oder-schwip-schwap",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.69,
-   "unitPriceExact": 0.69,
-   "pricePerLiter": 2.09,
-   "pricePerLiterExact": 2.090909090909091,
-   "totalLiters": 0.33,
-   "stale": false
-  },
-  {
    "id": "ab87f7f10239",
    "sourceId": "edeka",
    "chain": "edeka",
@@ -4506,7 +4276,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "6164a9c335ff",
@@ -4547,7 +4317,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "69ae198f1a0c",
@@ -4588,7 +4358,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "3951b74c3379",
@@ -4629,7 +4399,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "da1d30bfeb0d",
@@ -4670,7 +4440,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "e6cc09cd9611",
@@ -4711,7 +4481,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "2f79dc85dbe9",
@@ -4752,7 +4522,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "30d8b14e9cbe",
@@ -4793,7 +4563,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "677e42827b49",
@@ -4834,7 +4604,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "1ee01d47d39f",
@@ -4875,7 +4645,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "73fec5fd125a",
@@ -4916,7 +4686,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "d2b080994199",
@@ -4957,7 +4727,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "4848ca9004bf",
@@ -4998,7 +4768,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "546e3aa5aca7",
@@ -5039,7 +4809,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
+   "stale": true
   },
   {
    "id": "1c9df200bd52",
@@ -5080,185 +4850,7 @@
    "pricePerLiter": 0.83,
    "pricePerLiterExact": 0.8325,
    "totalLiters": 12,
-   "stale": false
-  },
-  {
-   "id": "daceda66630aa",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-emmerich-elten",
-    "penny-emmerich-nierenberger",
-    "penny-kleve",
-    "penny-bocholt-roonstr",
-    "penny-bocholt-westend",
-    "penny-bocholt-suderwick"
-   ],
-   "category": "frisdrank",
-   "brand": "Sprite",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 0.99,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": true,
-    "minQty": null,
-    "maxQty": null,
-    "notes": [
-     "Prijs alleen met coupon in de PENNY App."
-    ]
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.99,
-   "unitPriceExact": 0.99,
-   "pricePerLiter": 0.79,
-   "pricePerLiterExact": 0.792,
-   "totalLiters": 1.25,
-   "stale": false
-  },
-  {
-   "id": "631846696a1aa",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-rhede"
-   ],
-   "category": "frisdrank",
-   "brand": "Sprite",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 0.99,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": true,
-    "minQty": null,
-    "maxQty": null,
-    "notes": [
-     "Prijs alleen met coupon in de PENNY App."
-    ]
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 0.99,
-   "unitPriceExact": 0.99,
-   "pricePerLiter": 0.79,
-   "pricePerLiterExact": 0.792,
-   "totalLiters": 1.25,
-   "stale": false
-  },
-  {
-   "id": "daceda66630a",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-emmerich-elten",
-    "penny-emmerich-nierenberger",
-    "penny-kleve",
-    "penny-bocholt-roonstr",
-    "penny-bocholt-westend",
-    "penny-bocholt-suderwick"
-   ],
-   "category": "frisdrank",
-   "brand": "Sprite",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 1.19,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 1.19,
-   "unitPriceExact": 1.19,
-   "pricePerLiter": 0.95,
-   "pricePerLiterExact": 0.952,
-   "totalLiters": 1.25,
-   "stale": false
-  },
-  {
-   "id": "631846696a1a",
-   "sourceId": "penny",
-   "chain": "penny",
-   "chainName": "PENNY",
-   "scope": "store",
-   "storeIds": [
-    "penny-rhede"
-   ],
-   "category": "frisdrank",
-   "brand": "Sprite",
-   "product": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX",
-   "description": "je 1,25 l (1 l = 0.95)",
-   "variants": [],
-   "variantsOpen": true,
-   "variantAssumed": false,
-   "sugarTypes": [],
-   "packType": "fles",
-   "unitVolumeL": 1.25,
-   "unitsPerPack": 1,
-   "packPrice": 1.19,
-   "depositPerUnit": null,
-   "depositSource": "onbekend",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "conditions": {
-    "loyaltyCard": false,
-    "appCoupon": false,
-    "minQty": null,
-    "maxQty": null,
-    "notes": []
-   },
-   "sourceUrl": "https://www.penny.de/angebote/getraenke/coca-cola-fanta-sprite-oder-mezzo-mix",
-   "checkedAt": "2026-11-23T05:44:54.312Z",
-   "unitPrice": 1.19,
-   "unitPriceExact": 1.19,
-   "pricePerLiter": 0.95,
-   "pricePerLiterExact": 0.952,
-   "totalLiters": 1.25,
-   "stale": false
+   "stale": true
   },
   {
    "id": "42428e6a5e64",
